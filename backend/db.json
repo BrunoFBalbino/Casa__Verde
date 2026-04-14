@@ -1,0 +1,54 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "img": "/ofertas/ajuga.png",
+            "title": "ajuga",
+            "price": 21.55,
+            "estoque": 100
+        },
+        {
+            "id": 2,
+            "img": "/ofertas/cordyline.png",
+            "title": "cordyline",
+            "price": 28.40,
+            "estoque": 100
+        },
+        {
+            "id": 3,
+            "img": "/ofertas/crassula.png",
+            "title": "crassula",
+            "price": 20.50,
+            "estoque": 100
+        },
+        {
+            "id": 4,
+            "img": "/ofertas/cyperus.png",
+            "title": "cyperus",
+            "price": 22.00,
+            "estoque": 100
+        },
+        {
+            "id": 5,
+            "img": "/ofertas/datura.png",
+            "title": "datura",
+            "price": 32.00,
+            "estoque": 100
+        },
+        {
+            "id": 6,
+            "img": "/ofertas/delairea.png",
+            "title": "delairea",
+            "price": 20.00,
+            "estoque": 100
+        },
+
+         {
+            "id": 7,
+            "img": "    /ofertas/delairea.png",
+            "title": "TESTE DE ESTOQUE",
+            "price": 20.00,
+            "estoque": 0
+        }
+    ]
+}

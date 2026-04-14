@@ -1,0 +1,55 @@
+
+.conteiner{
+    display: flex;
+    justify-content: center;
+    margin: -1%;
+}
+
+.conteudo{
+    background-color: white;
+    display: flex;
+    justify-content: row;
+    align-items: center;
+    width: 53rem;
+    height: 17,5rem;
+    box-shadow: 10px 10px 30px rgba(0, 0, 0, 0.20);
+}
+
+.imagem{
+    display: flex;
+    width: 70%;
+    height: 100%;
+}
+
+.texto{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.texto :nth-child(n){
+    display: flex;
+    margin: 5% 0 ;
+    font-size: 1rem;
+    font-weight: 400;
+    color: rgba(32,32,32,0.5);
+}
+
+.texto :nth-child(2){
+     font-family: "Elsie Swash Caps", serif;
+    color: rgb(32, 32, 32);
+    font-size: 2rem;
+    font-weight: 900;
+}
+.topicos{
+    display: flex;
+    justify-content: row;
+    align-items: center;
+    gap: 10px;
+}
+.form{
+    background-color: rgba(255, 203, 71, 1);
+    width: 50px;
+    height: 50px;
+    border-radius: 100%;
+}

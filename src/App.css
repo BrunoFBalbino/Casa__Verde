@@ -1,0 +1,13 @@
+.App {
+  text-align: center;
+  margin: 0;
+}
+
+body{
+  background-image: url(./assets/imagens/Vector.png);
+  background-repeat: no-repeat;
+  background-position: top right;
+  background-size: 47%;
+  background-attachment: fixed;
+}
+

@@ -1,0 +1,18 @@
+.build{
+    margin: 0;
+    display: flex;
+    position: fixed;
+    justify-content: center;
+    background-color: rgb(241, 241, 241);
+    padding: 5%;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+
+}
+
+.build img{ 
+    width: 50%;
+}
+
+
